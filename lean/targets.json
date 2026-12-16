@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234200-6CD1-PolynomialInterpolantsFailToConvergeAlmostEverywhere",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e38817aa3062c4ed89bdcf614dbd55cc4dd56e85297b28e4f69c5ae2098748bb",
+      "source": {
+        "revision": "e936e886c2a45b7df1cb42ea0081c20242e1fe5f",
+        "path": "README.md",
+        "sha256": "b28578991686daefac4dc4f2096279329df2964e0913fdda2f69e482ccab59d7",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Item 2.42 in Some of Paul’s favorite problems, as transcribed in the opening question of Erdős Problems 1152.",
+        "prior_credit": "Erdős Problems lists the question under Paul Erdős and identifies item 2.42 of the 1999 booklet. Erdős, Kroó, and Szabados characterize node arrays supporting uniform approximation by interpolants when the degree allowance has a fixed positive margin. The Formal Conjectures authors recorded the vanishing-margin question as a Lean statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every such array and every such sequence of margins, does there exist a continuous function $f\\colon[-1,1]\\to\\mathbb R$ with the following property? For every sequence $(p_n)_{n\\ge 1}$ of real polynomials satisfying\n$$\n\\deg p_n<(1+\\varepsilon_n)n,\\qquad\np_n(x_{k,n})=f(x_{k,n})\\quad (n\\ge 1,\\ 1\\le k\\le n),\n$$\nwe have $p_n(x)\\not\\to f(x)$ for almost every $x\\in[-1,1]$. The same function $f$ must work for all these sequences of polynomials. The exceptional set of measure zero may depend on the sequence of polynomials.",
+          "title": "Erdős Problem 1152 on Almost-Everywhere Nonconvergence of Polynomial Interpolants",
+          "value": "The question asks whether an excess degree that is small relative to the number of nodes can change the almost-everywhere behavior of interpolation. It asks for a single continuous function that forces nonconvergence to its values for every admissible sequence of interpolants."
+        },
+        "zh": {
+          "statement": "对每个满足上述条件的节点阵和余量数列，是否都存在一个连续函数 $f\\colon[-1,1]\\to\\mathbb R$，使下述结论成立？对每个满足\n$$\n\\deg p_n<(1+\\varepsilon_n)n,\\qquad\np_n(x_{k,n})=f(x_{k,n})\\quad (n\\ge 1,\\ 1\\le k\\le n)\n$$\n的实系数多项式序列 $(p_n)_{n\\ge 1}$，对 $[-1,1]$ 中几乎所有的点 $x$，都有 $p_n(x)\\not\\to f(x)$。同一个函数 $f$ 须适用于这些多项式序列。零测例外集可以随多项式序列而变。",
+          "title": "埃尔德什第 1152 题：多项式插值几乎处处不收敛到原函数",
+          "value": "本题问，多项式次数超出节点数的部分相对于节点数趋于零时，插值的几乎处处收敛性质是否会改变。它要求一个连续函数同时使每个合条件的插值序列几乎处处不收敛到该函数的值。"
+        }
+      }
+    }
+  }
 }
